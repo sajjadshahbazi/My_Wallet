@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		C88F913930C4BDCC00E60BC9 /* WalletCore in Frameworks */ = {isa = PBXBuildFile; productRef = C88F913830C4BDCC00E60BC9 /* WalletCore */; };
+		C88F913B30C4BDCC00E60BC9 /* WalletCoreSwiftProtobuf in Frameworks */ = {isa = PBXBuildFile; productRef = C88F913A30C4BDCC00E60BC9 /* WalletCoreSwiftProtobuf */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		C87381FA30AA6C6E00853B8E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -57,6 +62,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C88F913930C4BDCC00E60BC9 /* WalletCore in Frameworks */,
+				C88F913B30C4BDCC00E60BC9 /* WalletCoreSwiftProtobuf in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -110,6 +117,8 @@
 			);
 			name = iosApp;
 			packageProductDependencies = (
+				C88F913830C4BDCC00E60BC9 /* WalletCore */,
+				C88F913A30C4BDCC00E60BC9 /* WalletCoreSwiftProtobuf */,
 			);
 			productName = iosApp;
 			productReference = E2F962765BC50FC25AA87B7E /* My Wallet.app */;
@@ -167,7 +176,7 @@
 			mainGroup = 0AB597193AED3014D6A24F5C;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				C8A0C83130C468FF0017E3E4 /* XCRemoteSwiftPackageReference "wallet-core" */,
+				C88F913730C4BDCC00E60BC9 /* XCLocalSwiftPackageReference "../WalletCore" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = D424E6A74BC579D81F7C780C /* Products */;
@@ -500,16 +509,23 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		C8A0C83130C468FF0017E3E4 /* XCRemoteSwiftPackageReference "wallet-core" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/trustwallet/wallet-core";
-			requirement = {
-				branch = master;
-				kind = branch;
-			};
+/* Begin XCLocalSwiftPackageReference section */
+		C88F913730C4BDCC00E60BC9 /* XCLocalSwiftPackageReference "../WalletCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../WalletCore;
 		};
-/* End XCRemoteSwiftPackageReference section */
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C88F913830C4BDCC00E60BC9 /* WalletCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WalletCore;
+		};
+		C88F913A30C4BDCC00E60BC9 /* WalletCoreSwiftProtobuf */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WalletCoreSwiftProtobuf;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = EC6C0FA694175CEC88E9D101 /* Project object */;
 }
