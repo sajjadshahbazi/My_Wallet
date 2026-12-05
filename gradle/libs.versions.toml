@@ -15,7 +15,7 @@ kotlin = "2.4.21"
 material3 = "1.12.0-alpha03"
 koin = "4.2.2"
 coroutines = "1.11.0"
-trustWalletCore = "4.8.4"
+trustWalletCore = "4.10.1"
 junitKtx = "1.3.0"
 androidx-navigation = "2.9.2"
 
