@@ -4,8 +4,15 @@ import Shared
 @main
 struct iOSApp: App {
 
+    private let privacyShield = PrivacyShield()
+
     init() {
-        IosKoinKt.startKoinIos(walletCoreBridge: SwiftWalletCoreBridge())
+        let keychain = KeychainStore()
+        IosKoinKt.startKoinIos(
+            walletCoreBridge: SwiftWalletCoreBridge(),
+            secretStoreBridge: keychain,
+            keyValueStoreBridge: keychain
+        )
     }
 
     var body: some Scene {
