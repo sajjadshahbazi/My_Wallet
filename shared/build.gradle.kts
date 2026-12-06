@@ -15,6 +15,7 @@ kotlin {
         iosTarget.binaries.framework {
             baseName = "Shared"
             isStatic = true
+            export(project(":data"))
         }
     }
     
@@ -57,7 +58,7 @@ kotlin {
             implementation(libs.koin.coreViewmodel)
 
             implementation(project(":domain"))
-            implementation(project(":data"))
+            api(project(":data"))
             implementation(libs.koin.core)
             implementation(libs.koin.compose)
             implementation(libs.koin.composeViewmodel)
